@@ -32,7 +32,7 @@ Existe una particularidad dentro de Ruby. Al ser un lenguaje interpretado, no es
 
 En el ejemplo estamos declarando un atributo llamado __"name"__ dentro de una función y otorgándole un valor predeterminado. 
 
-##Métodos get y set
+## Métodos get y set
 Dentro de Ruby los atributos de instancia no se pueden acceder directamente. La única forma para acceder a un atributo es mediante el uso de métodos que retornen el valor (get) por ejemplo: 
 ><img width="152" alt="Captura de Pantalla 2022-06-05 a la(s) 22 49 18" src="https://user-images.githubusercontent.com/92841886/172091491-15adf925-a8e3-4a53-92bf-f069e69d3d9e.png">
 
