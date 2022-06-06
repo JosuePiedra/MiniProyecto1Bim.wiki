@@ -102,3 +102,20 @@ Para crear este método lo que debemos escribir es la palabra clave __"def initi
 
 <img width="744" alt="Captura de Pantalla 2022-06-06 a la(s) 10 51 47" src="https://user-images.githubusercontent.com/92841886/172197391-cb13e740-5bb7-4231-b92f-6b6c827f45f2.png">
 
+## Sobrecarga de constructores
+
+Dentro de Ruby no es permitido el tener una sobrecargar de métodos (constructores). Es decir, no se pueden tener dos métodos que tengan un mismo nombre y su diferencia sean los argumentos. Esto se debe al tipo de lenguaje de programación que es. Y es que la sobrecarga de métodos es algo que se da dentro de lenguajes que contiene un tipeado estático, es decir, la vinculación de métodos sucede dentro del compilado. Ruby, al tener un tipeado dinámico, lo que realiza al momento de tener dos métodos con el mismo nombre es inhabilitar el primero y solo considerar el segundo método. 
+
+### Creación de objetos
+
+Para la creación de objetos, primeramente, se debe escribir el nombre del objeto seguidamente de un igual, el nombre de la clase de objetos con la palabra reservada __".new()"___ y en el caso de tener el constructor colocar los argumentos que se necesiten. De la siguiente forma:
+
+<img width="821" alt="Captura de Pantalla 2022-06-06 a la(s) 13 38 58" src="https://user-images.githubusercontent.com/92841886/172224967-f4148d4a-19b0-4749-95a1-dbc63ecfd0f8.png">
+
+Este sería el caso de que poseemos un constructor, en el caso de no tenerlo el código es idéntico solo que no se deben colocar argumentos. Se debe realizar de la siguiente forma: 
+
+<img width="796" alt="Captura de Pantalla 2022-06-06 a la(s) 13 41 48" src="https://user-images.githubusercontent.com/92841886/172225620-db1d7725-0fee-465b-98df-653c705f7fe9.png">
+
+##Validación de datos
+
+
