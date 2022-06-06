@@ -14,7 +14,7 @@ Dentro de Ruby la declaración de una clase es sencilla. Se debe utilizar la pal
 
 Si bien en Java se utilizan los "{}" para determinar el inicio y el final del contenido de una función, método, estructura, etc. Dentro de Ruby se utiliza la palabra reservada __"end"__. 
 
-##Atributos 
+## Atributos 
 
 Como ya se mencionó, una clase contiene métodos y atributos. Estos últimos son "características" que distinguen a las diferentes instancias de una clase. Dentro de Ruby existen dos tipos de atributos: 
 
