@@ -69,4 +69,26 @@ Finalmente, este método permite solo modificar el atributo. La forma es idénti
 
 <img width="249" alt="Captura de Pantalla 2022-06-05 a la(s) 23 46 50" src="https://user-images.githubusercontent.com/92841886/172096573-d8d19517-1f6f-49a5-bd50-b1fbb2355dfd.png">
 
+## Modificadores de acceso
+
+Dentro de Ruby, los modificadores de acceso interfieren en la visibilidad de los métodos de instancia. Estos pueden ser privados, públicos y protegidos. Por defecto, todos los métodos declarados son privados, a menos de que se les declare privados o protegidos. Los diferentes modificados son empleados para la abstracción de datos.
+
+### Modificador público
+
+Este es el modificador por defecto, por ende, no se necesita que se especifique si el método es público. Cuando un método es público significa que puede ser llamado desde cualquier parte del programa. Ya sea desde una diferente clase, método, etc. Por ejemplo, el método name, se puede llamar desde diferentes apartados del programa o directamente: 
+
+><img width="776" alt="Captura de Pantalla 2022-06-06 a la(s) 09 25 20" src="https://user-images.githubusercontent.com/92841886/172180782-139a1c90-161c-49ce-ad05-a984722fe431.png">
+
+### Modificador protegido
+
+Los métodos que son inicializados protegidos no pueden ser llamados directamente. Sin embargo, pueden ser llamados por métodos de otras clases que deriven de la clase donde se encuentra el método, o por métodos de la misma clase. Para declarar un método protegido utilizamos la palabra clave __"protected"__
+
+><img width="723" alt="Captura de Pantalla 2022-06-06 a la(s) 10 11 13" src="https://user-images.githubusercontent.com/92841886/172189415-48259582-e45e-4c12-ad67-932491f0ab3e.png">
+
+
+### Modificar privado
+
+De los tres métodos, este es el más seguro de todos. Pues, la única forma de acceder al mismo es mediante métodos de la misma clase. La forma de denominar que un método es privado es utilizando la palabra reservada ___"private"___ . A continuación se muestra un ejemplo:
+
+><img width="756" alt="Captura de Pantalla 2022-06-06 a la(s) 10 16 41" src="https://user-images.githubusercontent.com/92841886/172190561-c3a543b0-ad11-4d16-8f81-101e9a5550db.png">
 
