@@ -92,3 +92,13 @@ De los tres métodos, este es el más seguro de todos. Pues, la única forma de 
 
 ><img width="756" alt="Captura de Pantalla 2022-06-06 a la(s) 10 16 41" src="https://user-images.githubusercontent.com/92841886/172190561-c3a543b0-ad11-4d16-8f81-101e9a5550db.png">
 
+## Constructores 
+
+Como se menciono en el tema de atributos estos siempre son inicializados dentro de métodos. Hasta ahora hemos utilizado un método para declarar el atributo, sin embargo, eso no es eficiente pues tendríamos que crear un método para cada atributo. 
+
+Para esto usamos los constructores, dentro de Ruby este método especial se llama initialize. Cuando creamos un objeto de una clase que contiene este método, el programa automáticamente llama al método initialize. Lo único que debemos que otorgar (en el caso de requerirse) serían los argumentos. 
+
+Para crear este método lo que debemos escribir es la palabra clave __"def initialize"__ posteriormente la acción que deseemos que se realice siempre que se cree un objeto y finalmente la palabra clave __"end"__. De la siguiente forma: 
+
+<img width="744" alt="Captura de Pantalla 2022-06-06 a la(s) 10 51 47" src="https://user-images.githubusercontent.com/92841886/172197391-cb13e740-5bb7-4231-b92f-6b6c827f45f2.png">
+
