@@ -20,19 +20,20 @@ Como ya se mencionó, una clase contiene métodos y atributos. Estos últimos so
 
 ### Particularidad atributos Ruby
 
-Ruby es un lenguaje de tipeado dinámico, no es necesario que se declare el tipo de dato que es un atributo. Además de no tener la necesidad de ser inicializados, estos son privados siendo imposibles acceder a ellos directamente. Es por esto que siempre se utilizan métodos para inicializar y declarar variables directamente, y siempre que querramos acceder a un atributos lo haremos mediante estos métodos (si es que son públicos.).
-
+Ruby es un lenguaje de tipeado dinámico, no es necesario que se declare el tipo de dato que es un atributo. Además de no tener la necesidad de ser inicializados, estos son privados siendo imposibles acceder a ellos directamente. Es por esto que siempre se utilizan métodos para inicializar y declarar variables directamente, y siempre que queramos acceder a un atributos lo haremos mediante estos métodos (si es que son públicos.).
 
 ### Atributos de Clase
 
 Los atributos de Clase son atributos compartidos por todas las instancias de una clase. Es decir, es un atributo que es común entre todos los objetos. Los atributos de clase dentro de Ruby, se declaran con __"@@"__. 
+
 ><img width="131" alt="Captura de Pantalla 2022-06-05 a la(s) 20 21 40" src="https://user-images.githubusercontent.com/92841886/172079566-65c88194-7d89-4508-9c54-683e7de43504.png">
 
 ### Atributos de Instancia
 
 Los atributos de Instancia, son atributos que a diferencia de los de clases son atributos independientes para cada instancia de las clases. A diferencia de los atributos de Clase, se utilizan la palabra clave _"@"_.
+                                  
+Para declarar atributos se utiliza el símbolo reservado __"@"__.
 
- Para declarar atributos se utiliza el símbolo reservado __"@"__.
 ><img width="158" alt="Captura de Pantalla 2022-06-05 a la(s) 22 00 59" src="https://user-images.githubusercontent.com/92841886/172087322-30d14750-8cbc-4d2c-92c1-1edc53e911e6.png">
 
 En el ejemplo estamos declarando un atributo llamado __"name"__ dentro de una función y otorgándole un valor predeterminado. 
@@ -129,7 +130,7 @@ Este sería el caso de que poseemos un constructor, en el caso de no tenerlo el 
 
 <img width="796" alt="Captura de Pantalla 2022-06-06 a la(s) 13 41 48" src="https://user-images.githubusercontent.com/92841886/172225620-db1d7725-0fee-465b-98df-653c705f7fe9.png">
 
-##Validación de datos
+## Validación de datos
 
 
 
