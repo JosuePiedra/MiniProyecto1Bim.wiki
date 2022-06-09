@@ -146,7 +146,7 @@ Es posible colocar varias excepciones dentro de un método, en caso de que la an
 
 Existe la posibilidad de verificar dentro de un raise varias condiciones, utilizando los operadores lógicos (or, and). De esta forma: 
 
-<img width="918" alt="Captura de Pantalla 2022-06-09 a la(s) 01 25 27" src="https://user-images.githubusercontent.com/92841886/172779110-c6a954ca-9f96-4881-a6df-001bea629998.png">
+><img width="918" alt="Captura de Pantalla 2022-06-09 a la(s) 01 25 27" src="https://user-images.githubusercontent.com/92841886/172779110-c6a954ca-9f96-4881-a6df-001bea629998.png">
 
 
 
