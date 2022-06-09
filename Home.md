@@ -73,7 +73,7 @@ Como su nombre lo menciona, este atributo permite leer el contenido del atributo
 
 Finalmente, este método permite solo modificar el atributo. La forma es idéntica solo que se utiliza la palabra writer: 
 
-<img width="249" alt="Captura de Pantalla 2022-06-05 a la(s) 23 46 50" src="https://user-images.githubusercontent.com/92841886/172096573-d8d19517-1f6f-49a5-bd50-b1fbb2355dfd.png">
+><img width="249" alt="Captura de Pantalla 2022-06-05 a la(s) 23 46 50" src="https://user-images.githubusercontent.com/92841886/172096573-d8d19517-1f6f-49a5-bd50-b1fbb2355dfd.png">
 
 ## Modificadores de acceso
 
@@ -106,7 +106,7 @@ Para esto usamos los constructores, dentro de Ruby este método especial se llam
 
 Para crear este método lo que debemos escribir es la palabra clave __"def initialize"__ posteriormente la acción que deseemos que se realice siempre que se cree un objeto y finalmente la palabra clave __"end"__. De la siguiente forma: 
 
-<img width="744" alt="Captura de Pantalla 2022-06-06 a la(s) 10 51 47" src="https://user-images.githubusercontent.com/92841886/172197391-cb13e740-5bb7-4231-b92f-6b6c827f45f2.png">
+><img width="744" alt="Captura de Pantalla 2022-06-06 a la(s) 10 51 47" src="https://user-images.githubusercontent.com/92841886/172197391-cb13e740-5bb7-4231-b92f-6b6c827f45f2.png">
 
 ## Sobrecarga de constructores
 
@@ -124,13 +124,25 @@ Si ejecutamos el programa obtendremos un error, el cual nos comentará que se ne
 
 Para la creación de objetos, primeramente, se debe escribir el nombre del objeto seguidamente de un igual, el nombre de la clase de objetos con la palabra reservada __".new()"___ y en el caso de tener el constructor colocar los argumentos que se necesiten. De la siguiente forma:
 
-<img width="821" alt="Captura de Pantalla 2022-06-06 a la(s) 13 38 58" src="https://user-images.githubusercontent.com/92841886/172224967-f4148d4a-19b0-4749-95a1-dbc63ecfd0f8.png">
+><img width="821" alt="Captura de Pantalla 2022-06-06 a la(s) 13 38 58" src="https://user-images.githubusercontent.com/92841886/172224967-f4148d4a-19b0-4749-95a1-dbc63ecfd0f8.png">
 
 Este sería el caso de que poseemos un constructor, en el caso de no tenerlo el código es idéntico solo que no se deben colocar argumentos. Se debe realizar de la siguiente forma: 
 
-<img width="796" alt="Captura de Pantalla 2022-06-06 a la(s) 13 41 48" src="https://user-images.githubusercontent.com/92841886/172225620-db1d7725-0fee-465b-98df-653c705f7fe9.png">
+><img width="796" alt="Captura de Pantalla 2022-06-06 a la(s) 13 41 48" src="https://user-images.githubusercontent.com/92841886/172225620-db1d7725-0fee-465b-98df-653c705f7fe9.png">
 
 ## Validación de datos
+
+El último tema que se revisará, es acerca de la validación de datos. En este caso, hablamos de los datos que se otorgan para que los métodos realicen sus acciones. En java, se utilizan el método de throw y catch, sin embargo, dentro de Ruby estos términos hacen referencia a otras acciones. El sustituto de Throw es raise.
+
+Para lanzar un error utilizamos la palabra reservada __"raise"__ seguido del tipo de error, el mensaje que se quiera dar y, finalmente, se escribe unless seguido de la condición para que la excepción ocurra o no. A continuación se muestra un ejemplo, donde se utiliza este método.
+
+><img width="953" alt="Captura de Pantalla 2022-06-09 a la(s) 01 16 29" src="https://user-images.githubusercontent.com/92841886/172777673-c44b359e-3b3d-483f-b576-8a689048dbd7.png">.<img width="941" alt="Captura de Pantalla 2022-06-09 a la(s) 01 16 44" src="https://user-images.githubusercontent.com/92841886/172777713-d0390100-516a-4ff5-aa58-fcc01deae20a.png">
+
+Cosas a tener en cuenta, podemos colocar varias excepciones dentro de un método, en caso de que la anterior no ocurra se salta la siguiente. También un método muy importante para la verificación de excepciones es "variables".is_a? __tipo de dato__, que nos permite verificar el tipo de dato que se ingresa.
+
+Existe la posibilidad de verificar dentro de un raise varias condiciones, utilizando los operadores lógicos (or, and). De esta forma: 
+
+<img width="918" alt="Captura de Pantalla 2022-06-09 a la(s) 01 25 27" src="https://user-images.githubusercontent.com/92841886/172779110-c6a954ca-9f96-4881-a6df-001bea629998.png">
 
 
 
