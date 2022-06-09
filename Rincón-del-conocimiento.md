@@ -1,6 +1,6 @@
 # Proyecto Primer Bimestre
 
-El proyecto bimestral consistía en comprender los conceptos básicos sobre la de programación orientada a objetos, dentro de un lenguaje diferente a Java. Ruby fue el lenguaje seleccionado para esta actividad, pues es uno de los lenguajes más famosos para este paradigma de programación.
+El proyecto bimestral consistía en comprender los conceptos básicos sobre la programación orientada a objetos, dentro de un lenguaje diferente a Java. Ruby fue el lenguaje seleccionado para esta actividad, pues es uno de los lenguajes más famosos para este paradigma de programación.
 
 A continuación, se presentan los conceptos que se investigaron, la forma de emplearlos y ejemplos para que el entendimiento sea mejor. 
 
@@ -13,11 +13,11 @@ Dentro de Ruby la declaración de una clase es sencilla. Se debe utilizar la pal
 
 ><img width="128" alt="Captura de Pantalla 2022-06-05 a la(s) 19 36 42" src="https://user-images.githubusercontent.com/92841886/172077270-6bc478ac-fdd5-4388-a9e9-06a542be5420.png">
 
-Una cosa a resaltar es: dentro de Java se utilizan los "{}" para determinar el inicio y el final del contenido de una función, método o estructura. Dentro de Ruby se inicio con la palabra reservada de la estructura (class, def, etc) y para identificar su fin se escribe __"end"__. 
+Una cosa a resaltar es: dentro de Java se utilizan los "{}" para determinar el inicio y el final del contenido de una función, método o estructura. Dentro de Ruby se inicio con la palabra reservada de la estructura (class, def, etc) y para determinar su fin se escribe __"end"__. 
 
 ## Atributos 
 
-Como ya se mencionó, una clase contiene métodos y atributos. Estos últimos son "características" que distinguen a las diferentes instancias de una clase. Dentro de Ruby existen dos tipos de atributos, pero, primeramente se hablará acerca de una particular de Ruby.
+Como ya se mencionó, una clase contiene métodos y atributos. Estos últimos son "características" que distinguen a las diferentes instancias de una clase. A diferencia de lenguajes como Java y Python, Ruby posee una particularidad en la forma de declarar e inicializar los atributos. 
 
 ### Particularidad atributos Ruby
 
@@ -27,7 +27,7 @@ Ruby es un lenguaje de tipeado dinámico, por ende no es necesario que se declar
 
 Los atributos de Clase son atributos compartidos por todas las instancias de una clase. Es decir, es un atributo que es común entre todos los objetos.
 
-Los atributos de clase dentro de Ruby, se declaran con __"@@"__. 
+Los atributos de clase dentro de Ruby se declaran con __"@@"__ seguido del nombre que se le quiera otorgar. 
 
 ><img width="131" alt="Captura de Pantalla 2022-06-05 a la(s) 20 21 40" src="https://user-images.githubusercontent.com/92841886/172079566-65c88194-7d89-4508-9c54-683e7de43504.png">
 
@@ -53,7 +53,7 @@ De esta forma, si es que se desea imprimir el atributo name, se debe llamar al m
 Ahora bien, existe una forma dentro de Ruby mucho más sencilla, que nos evita la escritura de código. Esto se hace utilizando el comando attr_accessor. 
 
 ### Attr_accessor
-Como su nombre ya lo adelanta, es una acceso directo de un atributo. Si es que queremos evitar crear un método para obtener el valor, y otra para cambiarlo. Se debe escribir (fuera de cualquier método) ___"attr_accesor: "nombre del atributo" "___. Lo que sucede internamente, es que el lenguaje de programación crea el método get y set, evitándonos código. Se debe escribir de la siguiente forma: 
+Como su nombre ya lo adelanta, es una acceso directo de un atributo. Si es que queremos evitar crear un método para obtener el valor, y otra para cambiarlo. Se debe escribir (fuera de cualquier método) ___"attr_accesor: "nombre del atributo" "___. De esta forma el lenguaje de programación crea internamente el método get y set, evitándonos código. Se debe escribir de la siguiente forma: 
 
 ><img width="293" alt="Captura de Pantalla 2022-06-05 a la(s) 23 16 04" src="https://user-images.githubusercontent.com/92841886/172093875-83491559-e91d-438a-af9a-b8258e9cb294.png">
 
@@ -70,13 +70,13 @@ Además, se pueden declarar más atributos en una misma línea de código. De la
 
 ### Attr_reader
 
-Como su nombre lo menciona, este atributo permite leer el contenido del atributo, mas no, modificarlo. Es decir, cumple la función de un get de Java. La forma de utilizarlo es la misma que el método Attr_accessor. De la siguiente forma: 
+Como su nombre lo menciona, este atributo permite leer el contenido del atributo, mas no modificarlo. Es decir, cumple la función de un get de Java. La forma de utilizarlo es la misma que el método Attr_accessor. De la siguiente forma: 
  
 ><img width="190" alt="Captura de Pantalla 2022-06-05 a la(s) 23 44 40" src="https://user-images.githubusercontent.com/92841886/172096374-167a5f40-98cc-46f7-9369-698dce71bf7a.png">
 
 ### Attr_writer
 
-Finalmente, este método permite solo modificar el atributo. La forma es idéntica solo que se utiliza la palabra writer: 
+Finalmente, este método permite solo modificar el atributo. La forma es idéntica a las previas, solo que se implementa la palabra writer: 
 
 ><img width="249" alt="Captura de Pantalla 2022-06-05 a la(s) 23 46 50" src="https://user-images.githubusercontent.com/92841886/172096573-d8d19517-1f6f-49a5-bd50-b1fbb2355dfd.png">
 
@@ -86,7 +86,7 @@ Dentro de Ruby, los modificadores de acceso interfieren en la visibilidad de los
 
 ### Modificador público
 
-Este es el modificador por defecto, por ende, no se necesita que se especifique si el método es público. Cuando un método es público significa que puede ser llamado desde cualquier parte del programa. Ya sea desde una diferente clase, método, etc. Por ejemplo, el método name, se puede llamar desde diferentes apartados del programa: 
+Este es el modificador por defecto, por ende, no se necesita que se especifique si el método es público. Cuando un método es público significa que puede ser llamado desde cualquier parte del programa. Ya sea desde una diferente clase, método, etc.
 
 ><img width="776" alt="Captura de Pantalla 2022-06-06 a la(s) 09 25 20" src="https://user-images.githubusercontent.com/92841886/172180782-139a1c90-161c-49ce-ad05-a984722fe431.png">
 
@@ -104,23 +104,23 @@ De los tres métodos, este es el más seguro de todos. Pues, la única forma de 
 
 ## Constructores 
 
-Como se mencionó en el tema de atributos estos siempre son inicializados dentro de métodos. Hasta ahora hemos utilizado un método para declarar un atributo, sin embargo, esto significaría que deberíamos crear un método para cada atributo.
+Como se mencionó en el tema de atributos estos siempre son inicializados dentro de métodos. Hasta ahora hemos utilizado un método para declarar un atributo, sin embargo, esto implicaría crear un método para cada atributo.
 
-La solución a este problema es el constructor. Dentro de Ruby este método especial se llama initialize. Cuando creamos un objeto de una clase que contiene este método, el programa automáticamente llama al método initialize. Lo único que debemos que otorgar (en el caso de requerirse) serían los argumentos. 
+La solución a este problema es el constructor. Dentro de Ruby este método especial se llama initialize. Cuando se crea un objeto de una clase que contiene este método, el programa automáticamente llama al método initialize. Lo único que se debe otorgar (en el caso de requerirse) serían los argumentos. 
 
-Para crear este método lo que debemos escribir es la palabra clave __"def initialize"__ posteriormente la acción que deseemos que se realice siempre que se cree un objeto y, finalmente, la palabra clave __"end"__. 
+Para crear este método se utiliza la palabra clave __"def initialize"__ posteriormente la acción que deseemos que se realice siempre que se cree un objeto y, finalmente, la palabra clave __"end"__. 
 
 ><img width="744" alt="Captura de Pantalla 2022-06-06 a la(s) 10 51 47" src="https://user-images.githubusercontent.com/92841886/172197391-cb13e740-5bb7-4231-b92f-6b6c827f45f2.png">
 
 ## Sobrecarga de constructores
 
-Dentro de Ruby no es permitido el tener una sobrecargar de métodos (constructores). Es decir, no se pueden tener dos métodos que tengan un mismo nombre y su diferencia sean los argumentos. Esto se debe al tipo de lenguaje de programación que es. 
+Ruby no permite tener una sobrecargar de métodos (constructores). Es decir, no se pueden tener dos métodos que tengan un mismo nombre y su diferencia sean los argumentos. Esto se debe al tipo de lenguaje de programación que es. 
 
-Y es que la sobrecarga de métodos es algo que se da dentro de lenguajes que contiene un tipeado estático, es decir, la vinculación de métodos sucede dentro del compilado. Ruby, al tener un tipeado dinámico, lo que realiza al momento de tener dos métodos con el mismo nombre es inhabilitar el primero y considerar el segundo método. 
+Y es que la sobrecarga de métodos es algo que se da en lenguajes que contiene un tipado estático, donde la vinculación de métodos sucede dentro del compilado. Ruby es un programa que contiene tipado dinámico. Al momento de tener dos constructores (initialize), Ruby inhabilita el primero y solo considera el segundo al momento de crear objetos. 
 
 A continuación se presenta un ejemplo de sobrecarga de constructores: 
 
-><img width="845" alt="Captura de Pantalla 2022-06-07 a la(s) 10 32 28" src="https://user-images.githubusercontent.com/92841886/172421217-c8a65aab-2bac-4da1-9be6-16f66c28cacc.png">
+><img width="820" alt="Captura de Pantalla 2022-06-09 a la(s) 08 31 11" src="https://user-images.githubusercontent.com/92841886/172859220-ce0e401f-1028-47f2-91d7-f565e88b94d0.png">
 
 Si ejecutamos el programa obtendremos un error, el cual nos comentará que se deben brindar 3 argumentos, no 4. Es decir, ignora el primer constructor con cuatro argumentos y considera solo el último. Lo mismo sucede con todos los métodos. 
 
@@ -136,13 +136,13 @@ Esto en el caso de que se posee un constructor. De no tenerlo el código es idé
 
 ## Validación de datos
 
-El último tema que se revisará es la validación de datos. En este caso, hablamos de los datos que se otorgan para que los métodos realicen sus acciones. En java, se utilizan el método de throw y catch, sin embargo, dentro de Ruby estos términos generan otras acciones. 
+El último tema que se revisará es la validación de datos. En este caso, hablamos de los datos que se otorgan para que los métodos realicen sus acciones. En java, se utilizan throw y catch, sin embargo, dentro de Ruby son términos empleados para otras acciones. 
 
 Para lanzar un error dentro de Ruby utilizamos la palabra reservada __"raise"__ seguido del tipo de error, el mensaje que se quiera dar y, finalmente, se escribe unless seguido de la condición para que la excepción ocurra o no. 
 
 ><img width="953" alt="Captura de Pantalla 2022-06-09 a la(s) 01 16 29" src="https://user-images.githubusercontent.com/92841886/172777673-c44b359e-3b3d-483f-b576-8a689048dbd7.png">.<img width="941" alt="Captura de Pantalla 2022-06-09 a la(s) 01 16 44" src="https://user-images.githubusercontent.com/92841886/172777713-d0390100-516a-4ff5-aa58-fcc01deae20a.png">
 
-Es posible colocar varias excepciones dentro de un método, en caso de que la anterior no ocurra se salta la siguiente. También un método muy importante para la verificación de excepciones es "variables".is_a? __tipo de dato__, que nos permite verificar el tipo de dato que se ingresa.
+Es posible colocar varias excepciones dentro de un método, en caso de que la anterior no ocurra analiza la siguiente. También un método muy importante para la verificación de excepciones es "variables".is_a? __tipo de dato__, que nos permite verificar el tipo de dato que se ingresa.
 
 Existe la posibilidad de verificar dentro de un raise varias condiciones, utilizando los operadores lógicos (or, and). De esta forma: 
 
