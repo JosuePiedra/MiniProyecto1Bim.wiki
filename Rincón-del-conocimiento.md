@@ -140,7 +140,7 @@ El último tema que se revisará es la validación de datos. En este caso, habla
 
 Para lanzar un error dentro de Ruby utilizamos la palabra reservada __"raise"__ seguido del tipo de error, el mensaje que se quiera dar y, finalmente, se escribe unless seguido de la condición para que la excepción ocurra o no. 
 
-><img width="953" alt="Captura de Pantalla 2022-06-09 a la(s) 01 16 29" src="https://user-images.githubusercontent.com/92841886/172777673-c44b359e-3b3d-483f-b576-8a689048dbd7.png">.<img width="941" alt="Captura de Pantalla 2022-06-09 a la(s) 01 16 44" src="https://user-images.githubusercontent.com/92841886/172777713-d0390100-516a-4ff5-aa58-fcc01deae20a.png">
+><img width="621" alt="Captura de Pantalla 2022-06-09 a la(s) 19 57 57" src="https://user-images.githubusercontent.com/92841886/172969192-d9d5bdbf-86bb-4d1c-8da8-29a373f0d424.png"> <img width="538" alt="Captura de Pantalla 2022-06-09 a la(s) 19 58 38" src="https://user-images.githubusercontent.com/92841886/172969258-6a079bc5-1a62-446d-88f9-9bda1acc04d4.png">
 
 Es posible colocar varias excepciones dentro de un método, en caso de que la anterior no ocurra analiza la siguiente. También un método muy importante para la verificación de excepciones es "variables".is_a? __tipo de dato__, que nos permite verificar el tipo de dato que se ingresa.
 
